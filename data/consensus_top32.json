@@ -1,0 +1,435 @@
+[
+  {
+    "consensusRank": 1,
+    "name": "Gavin McKenna",
+    "slug": "gavin-mckenna",
+    "pos": "LW",
+    "avg": 1.0,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 1,
+      "upside": 1,
+      "cs_na": 1
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 2,
+    "name": "Ivar Stenberg",
+    "slug": "ivar-stenberg",
+    "pos": null,
+    "avg": 1.67,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 2,
+      "upside": 2,
+      "cs_eu": 1
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 3,
+    "name": "Chase Reid",
+    "slug": "chase-reid",
+    "pos": "D",
+    "avg": 2.67,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 3,
+      "upside": 3,
+      "cs_na": 2
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 4,
+    "name": "Caleb Malhotra",
+    "slug": "c-caleb-malhotra-brantford-bulldogs-ohl-2026-draft",
+    "pos": "C",
+    "avg": 4.67,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 4,
+      "upside": 4,
+      "cs_na": 6
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 5,
+    "name": "Keaton Verhoeff",
+    "slug": "keaton-verhoeff",
+    "pos": "D",
+    "avg": 4.67,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 5,
+      "upside": 5,
+      "cs_na": 4
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 6,
+    "name": "Carson Carels",
+    "slug": "carson-carels",
+    "pos": "D",
+    "avg": 5.0,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 6,
+      "upside": 6,
+      "cs_na": 3
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 7,
+    "name": "Alberts Smits",
+    "slug": "alberts-smits",
+    "pos": null,
+    "avg": 5.33,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 7,
+      "upside": 7,
+      "cs_eu": 2
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 8,
+    "name": "Viggo Bjorck",
+    "slug": "viggo-bjorck",
+    "pos": null,
+    "avg": 7.33,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 9,
+      "upside": 9,
+      "cs_eu": 4
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 9,
+    "name": "Tynan Lawrence",
+    "slug": "tynan-lawrence",
+    "pos": "C",
+    "avg": 7.67,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 8,
+      "upside": 8,
+      "cs_na": 7
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 10,
+    "name": "Daxon Rudolph",
+    "slug": "daxon-rudolph",
+    "pos": "D",
+    "avg": 9.67,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 10,
+      "upside": 14,
+      "cs_na": 5
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 11,
+    "name": "Ethan Belchetz",
+    "slug": "ethan-belchetz",
+    "pos": "LW",
+    "avg": 10.0,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 11,
+      "cs_na": 9
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 12,
+    "name": "Malte Gustafsson",
+    "slug": "malte-gustafsson",
+    "pos": null,
+    "avg": 10.67,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 12,
+      "upside": 13,
+      "cs_eu": 7
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 13,
+    "name": "Oliver Suvanto",
+    "slug": "oliver-suvanto",
+    "pos": null,
+    "avg": 11.0,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 18,
+      "upside": 12,
+      "cs_eu": 3
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 14,
+    "name": "Elton Hermansson",
+    "slug": "elton-hermansson",
+    "pos": null,
+    "avg": 12.0,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 19,
+      "cs_eu": 5
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 15,
+    "name": "Oscar Hemming",
+    "slug": "w-oscar-hemming-boston-college-ncaa-2026-draft",
+    "pos": "LW",
+    "avg": 12.5,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 14,
+      "cs_na": 11
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 16,
+    "name": "Wyatt Cullen",
+    "slug": "wyatt-cullen",
+    "pos": "LW",
+    "avg": 12.67,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 15,
+      "upside": 10,
+      "cs_na": 13
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 17,
+    "name": "Nikita Klepov",
+    "slug": "nikita-klepov",
+    "pos": "RW",
+    "avg": 14.33,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 20,
+      "upside": 15,
+      "cs_na": 8
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 18,
+    "name": "Ryan Lin",
+    "slug": "ryan-lin",
+    "pos": "D",
+    "avg": 14.5,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 13,
+      "cs_na": 16
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 19,
+    "name": "Adam Novotny",
+    "slug": "adam-novotny",
+    "pos": "LW",
+    "avg": 15.0,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 16,
+      "cs_na": 14
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 20,
+    "name": "Xavier Villeneuve",
+    "slug": "ld-xavier-villeneuve-blainville-boisbriand-armada-qmjhl-2026-draft",
+    "pos": "D",
+    "avg": 15.33,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 17,
+      "upside": 11,
+      "cs_na": 18
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 21,
+    "name": "Ilia Morozov",
+    "slug": "ilia-morozov",
+    "pos": "C",
+    "avg": 16.0,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 22,
+      "cs_na": 10
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 22,
+    "name": "Juho Piiparinen",
+    "slug": "d-juho-piiparinen-pelicans-u18-sm-sarja-2026-draft",
+    "pos": null,
+    "avg": 16.0,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 26,
+      "cs_eu": 6
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 23,
+    "name": "JP Hurlbert",
+    "slug": "jp-hurlbert",
+    "pos": "LW",
+    "avg": 17.5,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 23,
+      "cs_na": 12
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 24,
+    "name": "William Hakansson",
+    "slug": "william-hakansson",
+    "pos": null,
+    "avg": 18.5,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 27,
+      "cs_eu": 10
+    },
+    "hasDossier": false
+  },
+  {
+    "consensusRank": 25,
+    "name": "Maddox Dagenais",
+    "slug": "maddox-dagenais",
+    "pos": "C",
+    "avg": 19.5,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 24,
+      "cs_na": 15
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 26,
+    "name": "Alexander Command",
+    "slug": "c-alexander-command-\u00f6rebro-hk-u20-u20-nationell-2026-draft",
+    "pos": null,
+    "avg": 21.0,
+    "coverage": 1,
+    "ranks": {
+      "tankathon": 21
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 27,
+    "name": "Liam Ruck",
+    "slug": "liam-ruck",
+    "pos": "RW",
+    "avg": 22.0,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 29,
+      "upside": 17,
+      "cs_na": 20
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 28,
+    "name": "Nikita Shcherbakov",
+    "slug": "ld-nikita-shcherbakov-salavat-yulaev-ufa-khl-2026-draft",
+    "pos": null,
+    "avg": 24.0,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 39,
+      "cs_eu": 9
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 29,
+    "name": "Markus Ruck",
+    "slug": "markus-ruck",
+    "pos": "RW",
+    "avg": 24.33,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 32,
+      "upside": 18,
+      "cs_na": 23
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 30,
+    "name": "Yegor Shilov",
+    "slug": "yegor-shilov",
+    "pos": "C",
+    "avg": 26.0,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 33,
+      "cs_na": 19
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 31,
+    "name": "Tommy Bleyl",
+    "slug": "tommy-bleyl",
+    "pos": "D",
+    "avg": 27.0,
+    "coverage": 3,
+    "ranks": {
+      "tankathon": 38,
+      "upside": 26,
+      "cs_na": 17
+    },
+    "hasDossier": true
+  },
+  {
+    "consensusRank": 32,
+    "name": "Brooks Rogowski",
+    "slug": "brooks-rogowski",
+    "pos": "C",
+    "avg": 27.5,
+    "coverage": 2,
+    "ranks": {
+      "tankathon": 34,
+      "cs_na": 21
+    },
+    "hasDossier": true
+  }
+]
